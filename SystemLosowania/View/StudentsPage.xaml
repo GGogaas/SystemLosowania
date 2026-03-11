@@ -1,0 +1,99 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SystemLosowania.View.StudentsPage"
+             Title="Students">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,Auto,*"
+      Padding="16"
+      StyleClass="page">
+
+        <Label Grid.Row="0"
+           Text="{Binding SchoolClass.ClassName}"
+           StyleClass="title"/>
+
+        <Label Grid.Row="1"
+           Text="{Binding SchoolClass.LuckyNumber, StringFormat='Szczęśliwy numerek: {0}'}"
+           StyleClass="muted"/>
+
+        <Frame Grid.Row="2"
+           StyleClass="card"
+           x:Name="pickedCard">
+
+            <VerticalStackLayout Spacing="8">
+
+                <Label Text="Wylosowana osoba:"
+                   StyleClass="muted"/>
+
+                <Label Text="{Binding PickedStudent}"
+                   StyleClass="picked"/>
+
+                <Button Text="Losuj"
+                    Command="{Binding PickRandomCommand}"
+                    StyleClass="btnPrimary"
+                    x:Name="pickButton"/>
+
+            </VerticalStackLayout>
+
+        </Frame>
+
+        <HorizontalStackLayout Grid.Row="3"
+                           Spacing="8"
+                           StyleClass="row">
+
+            <Entry Placeholder="Imię i nazwisko"
+               Text="{Binding NewStudentName}"
+               StyleClass="input"
+               HorizontalOptions="FillAndExpand"/>
+
+            <Button Text="Add"
+                Command="{Binding AddStudentCommand}"
+                StyleClass="btnPrimary"/>
+
+        </HorizontalStackLayout>
+
+        <CollectionView Grid.Row="4"
+                    ItemsSource="{Binding Students}"
+                    StyleClass="list">
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate>
+
+                    <Frame StyleClass="cardRow">
+
+                        <Grid ColumnDefinitions="Auto,*,Auto,Auto"
+                          ColumnSpacing="10">
+
+                            <CheckBox IsChecked="{Binding IsPresent}"
+                                  VerticalOptions="Center"/>
+
+                            <Label Grid.Column="1"
+                               Text="{Binding Name}"
+                               StyleClass="cardTitle"
+                               VerticalOptions="Center"/>
+
+                            <Button Grid.Column="2"
+                                Text="Edit"
+                                StyleClass="btnGhost"
+                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RenameStudentCommand}"
+                                CommandParameter="{Binding .}"/>
+
+                            <Button Grid.Column="3"
+                                Text="X"
+                                StyleClass="btnDangerSmall"
+                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.DeleteStudentCommand}"
+                                CommandParameter="{Binding .}"/>
+
+                        </Grid>
+
+                    </Frame>
+
+                </DataTemplate>
+
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>

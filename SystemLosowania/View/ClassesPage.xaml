@@ -1,0 +1,62 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SystemLosowania.View.ClassesPage"
+             Title="Classes"
+             >
+
+    <VerticalStackLayout Spacing="12" Padding="16" StyleClass="page">
+
+        <Label Text="System losowania osoby"
+               StyleClass="title" />
+
+        <HorizontalStackLayout Spacing="8" StyleClass="row">
+            <Entry Placeholder="np. 1A"
+                   Text="{Binding NewClassName}"
+                   StyleClass="input"
+                   x:Name="ClassNameEntry"
+                   AutomationId="classNameEntry" />
+
+            <Button Text="Add"
+                    Command="{Binding AddClassCommand}"
+                    StyleClass="btnPrimary"
+                    x:Name="AddClassButton"
+                    AutomationId="addClassButton" />
+        </HorizontalStackLayout>
+
+        <CollectionView ItemsSource="{Binding Classes}"
+                        SelectedItem="{Binding SelectedClass}"
+                        SelectionMode="Single"
+                        StyleClass="list"
+                        x:Name="ClassesList"
+                        AutomationId="classesList">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame StyleClass="card" Padding="12">
+                        <Label Text="{Binding ClassName}" StyleClass="cardTitle" />
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <HorizontalStackLayout Spacing="8" StyleClass="rowBottom">
+            <Button Text="Open"
+                    Command="{Binding OpenStudentsCommand}"
+                    StyleClass="btnPrimary"
+                    x:Name="OpenStudentsButton"
+                    AutomationId="openStudentsButton" />
+
+            <Button Text="Delete"
+                    Command="{Binding DeleteClassCommand}"
+                    StyleClass="btnDanger"
+                    x:Name="DeleteClassButton"
+                    AutomationId="deleteClassButton" />
+
+            <Button Text="Reload"
+                    Command="{Binding LoadCommand}"
+                    StyleClass="btnGhost"
+                    x:Name="ReloadButton"
+                    AutomationId="reloadButton" />
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>

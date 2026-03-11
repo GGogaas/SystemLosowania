@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SystemLosowania", "SystemLosowania\SystemLosowania.csproj", "{BBC2BB81-608C-4363-9EE3-1AB55EDA53B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBC2BB81-608C-4363-9EE3-1AB55EDA53B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBC2BB81-608C-4363-9EE3-1AB55EDA53B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBC2BB81-608C-4363-9EE3-1AB55EDA53B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBC2BB81-608C-4363-9EE3-1AB55EDA53B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C8A00363-63A9-4D7A-8818-D0D591754BB6}
+	EndGlobalSection
+EndGlobal

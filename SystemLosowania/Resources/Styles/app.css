@@ -1,0 +1,124 @@
+﻿
+.page {
+    background-color: #0f172a;
+}
+
+.title {
+    font-size: 22;
+    font-attributes: bold;
+    color: #e2e8f0;
+}
+
+^shell {
+    -maui-shell-background: #1e293b;
+    -maui-shell-title-color: #ffffff;
+    -maui-shell-foreground: #ffffff;
+    -maui-shell-accent-color: #3b82f6;
+    -maui-shell-unselected-color: #94a3b8;
+}
+
+
+.muted {
+    color: #94a3b8;
+}
+
+Frame {
+    padding: 12;
+}
+
+Frame.card > Label {
+    color: #7dd3fc;
+    font-size: 17;
+    font-attributes: bold;
+}
+
+CollectionView {
+    margin-top: 10;
+}
+
+.input {
+    background-color: #111827;
+    color: #e5e7eb;
+    placeholder-color: #64748b;
+    height: 44;
+    padding: 10;
+    border-radius: 12;
+}
+
+
+.row {
+    margin-top: 6;
+}
+
+.rowBottom {
+    margin-top: 8;
+}
+
+
+.list {
+    margin-top: 6;
+}
+
+.card {
+    background-color: #111827;
+    border-radius: 16;
+    border-color: #1e293b;
+    border-width: 1;
+}
+
+.cardRow {
+    background-color: #111827;
+    border-radius: 14;
+}
+
+.cardTitle {
+    color: #e5e7eb;
+    font-size: 16;
+}
+
+.picked {
+    color: #fbbf24;
+    font-size: 20;
+    font-attributes: bold;
+}
+
+
+.btnPrimary {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 12;
+    height: 44;
+}
+
+.btnGhost {
+    background-color: transparent;
+    color: #93c5fd;
+    border-color: #1e3a8a;
+    border-width: 1;
+    border-radius: 12;
+    height: 44;
+}
+
+.btnDanger {
+    background-color: #dc2626;
+    color: white;
+    border-radius: 12;
+    height: 44;
+}
+
+.btnDangerSmall {
+    background-color: #dc2626;
+    color: white;
+    border-radius: 10;
+    height: 36;
+    width: 40;
+}
+
+#pickButton {
+    background-color: #22c55e;
+}
+
+#pickedCard {
+    border-color: #fbbf24;
+    border-width: 1;
+}
